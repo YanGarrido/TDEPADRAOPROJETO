@@ -1,0 +1,5 @@
+# Java compilado
+*.class
+
+# VS Code
+.vscode/
